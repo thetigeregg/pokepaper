@@ -82,7 +82,7 @@
     "@angular/service-worker": "^22.3.0",
     "@capacitor-community/sqlite": "^8.1.1",
     "@capacitor/app": "^8.1.2",
-    "@capacitor/core": "^8.6.2",
+    "@capacitor/core": "^9.0.0",
     "@capacitor/filesystem": "^8.1.5",
     "@capacitor/ios": "^8.6.2",
     "@capacitor/preferences": "^8.0.1",
