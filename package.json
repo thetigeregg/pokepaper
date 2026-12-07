@@ -36,7 +36,7 @@
     "@angular/language-service": "^22.3.0",
     "@capacitor/cli": "^8.6.2",
     "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/config-conventional": "^21.3.0",
     "@ionic/angular-toolkit": "^13.0.0",
     "@thetigeregg/commitlint-config": "^2.0.3",
     "@thetigeregg/dev-cli": "^5.1.0",
