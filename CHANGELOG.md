@@ -261,3 +261,7 @@
 ## v0.40.0 - 2026-11-25
 
 - 23b655d feat(cards): change and restore Cardmarket matches TCGdex made (#78)
+
+## v0.40.1 - 2026-12-09
+
+- 6e5ff8f build(ios): upgrade to Capacitor 9 (#87)
