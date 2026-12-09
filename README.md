@@ -25,7 +25,7 @@ It runs as a web app and as a native iOS app (Capacitor). It works offline: data
 
 ## Prerequisites
 
-- Node.js `24.22.3` (see `.nvmrc`)
+- Node.js `24.23.0` (see `.nvmrc`)
 - npm
 
 ## Local Development
@@ -102,6 +102,8 @@ AUTH_DEV_BYPASS=true npm run start:server   # LAN builds can't use passkeys
 npm run sync:ios:local                      # web build against your LAN IP + npx cap sync
 npx cap open ios                            # run the App DEV scheme
 ```
+
+Run `npm run sync:ios:local` (or at least `npx cap sync ios`) after every `npm install` / `npm ci`, before opening Xcode. Under Capacitor 9 the app resolves Capacitor from the local `ios/App/CapApp-SPM/symlinks/capacitor-ios` package. That link points into `node_modules` and is created by `cap sync`; it's gitignored because the NAS stack deploy refuses repos that contain symlinks. Every plugin only points at it after `cap sync` rewrites its `Package.swift` inside `node_modules`: the published manifests reference the remote Capacitor package instead (`capacitor-swift-pm` for the plugins still on 8.x, `capacitor.git` for the 9.x ones). A fresh install restores those manifests, so Xcode's package resolution fails until you sync. CI and fastlane already sync before building.
 
 Setup, the prod build, and how the scripts fit together are in [`docs/ios.md`](docs/ios.md).
 

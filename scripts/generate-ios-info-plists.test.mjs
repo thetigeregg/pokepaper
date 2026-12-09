@@ -54,11 +54,11 @@ test('orderMergedPlistKeys follows canonical Info.plist key order', () => {
   const ordered = orderMergedPlistKeys({
     UIViewControllerBasedStatusBarAppearance: true,
     CFBundleDisplayName: 'PokePaper Dev',
-    CAPACITOR_DEBUG: '$(CAPACITOR_DEBUG)',
+    CFBundleDevelopmentRegion: 'en',
   });
 
   assert.deepEqual(Object.keys(ordered), [
-    'CAPACITOR_DEBUG',
+    'CFBundleDevelopmentRegion',
     'CFBundleDisplayName',
     'UIViewControllerBasedStatusBarAppearance',
   ]);
@@ -78,12 +78,16 @@ test('mergeInfoPlistVariant merges shared and overlay plists from repo', () => {
     merged.NSLocalNetworkUsageDescription,
     'PokePaper needs access to your local network to connect to the development server on your computer.'
   );
-  assert.equal(merged.CAPACITOR_DEBUG, '$(CAPACITOR_DEBUG)');
+  // Capacitor 9 builds from source and checks the DEBUG compilation condition.
+  assert.equal(merged.CAPACITOR_DEBUG, undefined);
 });
 
 test('mergeInfoPlistVariant keeps the UIScene manifest in both variants', () => {
   // The iOS 27 SDK refuses to launch apps without a scene manifest, so both the
-  // dev and prod builds must carry it through the shared plist.
+  // dev and prod builds must carry it through the shared plist. Since Capacitor 9
+  // the AppDelegate builds the scene configuration in code (App.swift owns the
+  // window), so the manifest only declares single-scene support and there is no
+  // main storyboard.
   const repoRoot = process.cwd();
 
   for (const variant of ['dev', 'prod']) {
@@ -93,18 +97,8 @@ test('mergeInfoPlistVariant keeps the UIScene manifest in both variants', () => 
     });
     const manifest = merged.UIApplicationSceneManifest;
 
-    assert.equal(manifest?.UIApplicationSupportsMultipleScenes, false, variant);
-    assert.deepEqual(
-      manifest?.UISceneConfigurations?.UIWindowSceneSessionRoleApplication,
-      [
-        {
-          UISceneConfigurationName: 'Default Configuration',
-          UISceneDelegateClassName: '$(PRODUCT_MODULE_NAME).SceneDelegate',
-          UISceneStoryboardFile: 'Main',
-        },
-      ],
-      variant
-    );
+    assert.deepEqual(manifest, { UIApplicationSupportsMultipleScenes: false }, variant);
+    assert.equal(merged.UIMainStoryboardFile, undefined, variant);
 
     const keys = Object.keys(merged);
     assert.ok(
