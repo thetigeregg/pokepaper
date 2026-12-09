@@ -12,7 +12,6 @@
 		50379B232058CBB4000EE86E /* capacitor.config.json in Resources */ = {isa = PBXBuildFile; fileRef = 50379B222058CBB4000EE86E /* capacitor.config.json */; };
 		504EC3081FED79650016851F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504EC3071FED79650016851F /* AppDelegate.swift */; };
 		548E922E7FE5069569EB3134 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C595F078A2FE7568CC222A77 /* SceneDelegate.swift */; };
-		504EC30D1FED79650016851F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30B1FED79650016851F /* Main.storyboard */; };
 		504EC30F1FED79650016851F /* Assets.shared.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.shared.xcassets */; };
 		C9F2C1C49345E6CB47F3E9F2 /* Assets.dev.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E30787F0B3F4C5B96A006F42 /* Assets.dev.xcassets */; };
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
@@ -23,12 +22,15 @@
 		8C9AAA91C314C950408D8FD2 /* CapApp-SPM in Frameworks */ = {isa = PBXBuildFile; productRef = 4D22ABE82AF431CB00220026 /* CapApp-SPM */; };
 		9195D8DB31A0D5823CFFF33F /* config.xml in Resources */ = {isa = PBXBuildFile; fileRef = 2FAD9762203C412B000D30F8 /* config.xml */; };
 		1893A310EA05AE1C824DDAE9 /* capacitor.config.json in Resources */ = {isa = PBXBuildFile; fileRef = 50379B222058CBB4000EE86E /* capacitor.config.json */; };
-		9447761710470296BCDA34DA /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30B1FED79650016851F /* Main.storyboard */; };
 		0783CED893CA8A93FEFD9C3E /* Assets.shared.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.shared.xcassets */; };
 		4C73888D797E13FC23EEED8B /* Assets.prod.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3C1B7CF7F457B24FB7E02BF4 /* Assets.prod.xcassets */; };
 		0EA4BDA4AA536AB3D11F81A8 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		7DB7E695962D132BB395B97A /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
 		C0BB2A7339F015A6906FD741 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BCFFACA414D38DF39EC2CEDF /* PrivacyInfo.xcprivacy */; };
+		A3FE550877FE4C5EAD62439E /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3721664011614E228A74E7B5 /* App.swift */; };
+		4DF7532A8AA04C0797CCE417 /* CapacitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1BA663B535442DA8F28297 /* CapacitorView.swift */; };
+		E1F17CFC78D6792B8F6B02FA /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3721664011614E228A74E7B5 /* App.swift */; };
+		EBD69BEA2FAB22763DE1306A /* CapacitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1BA663B535442DA8F28297 /* CapacitorView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -38,7 +40,6 @@
 		2CCE7D71BBA84306E917C1BA /* App PROD.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "App PROD.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		504EC3071FED79650016851F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		C595F078A2FE7568CC222A77 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		504EC30C1FED79650016851F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		504EC30E1FED79650016851F /* Assets.shared.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.shared.xcassets; sourceTree = "<group>"; };
 		E30787F0B3F4C5B96A006F42 /* Assets.dev.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.dev.xcassets; sourceTree = "<group>"; };
 		3C1B7CF7F457B24FB7E02BF4 /* Assets.prod.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.prod.xcassets; sourceTree = "<group>"; };
@@ -54,6 +55,8 @@
 		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
 		7A3E5C1D9B2F4E6A8C0D1F23 /* release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = release.xcconfig; path = ../release.xcconfig; sourceTree = SOURCE_ROOT; };
 		BCFFACA414D38DF39EC2CEDF /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3721664011614E228A74E7B5 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		6B1BA663B535442DA8F28297 /* CapacitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapacitorView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -101,7 +104,6 @@
 				50379B222058CBB4000EE86E /* capacitor.config.json */,
 				504EC3071FED79650016851F /* AppDelegate.swift */,
 				C595F078A2FE7568CC222A77 /* SceneDelegate.swift */,
-				504EC30B1FED79650016851F /* Main.storyboard */,
 				504EC30E1FED79650016851F /* Assets.shared.xcassets */,
 				E30787F0B3F4C5B96A006F42 /* Assets.dev.xcassets */,
 				3C1B7CF7F457B24FB7E02BF4 /* Assets.prod.xcassets */,
@@ -116,6 +118,8 @@
 				2FAD9762203C412B000D30F8 /* config.xml */,
 				50B271D01FEDC1A000F3C39B /* public */,
 				BCFFACA414D38DF39EC2CEDF /* PrivacyInfo.xcprivacy */,
+				3721664011614E228A74E7B5 /* App.swift */,
+				6B1BA663B535442DA8F28297 /* CapacitorView.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -216,7 +220,6 @@
 				504EC30F1FED79650016851F /* Assets.shared.xcassets in Resources */,
 				C9F2C1C49345E6CB47F3E9F2 /* Assets.dev.xcassets in Resources */,
 				50379B232058CBB4000EE86E /* capacitor.config.json in Resources */,
-				504EC30D1FED79650016851F /* Main.storyboard in Resources */,
 				2FAD9763203C412B000D30F8 /* config.xml in Resources */,
 				C691A6CF5EDB86CBA3807EE2 /* PrivacyInfo.xcprivacy in Resources */,
 			);
@@ -231,7 +234,6 @@
 				0783CED893CA8A93FEFD9C3E /* Assets.shared.xcassets in Resources */,
 				4C73888D797E13FC23EEED8B /* Assets.prod.xcassets in Resources */,
 				1893A310EA05AE1C824DDAE9 /* capacitor.config.json in Resources */,
-				9447761710470296BCDA34DA /* Main.storyboard in Resources */,
 				9195D8DB31A0D5823CFFF33F /* config.xml in Resources */,
 				C0BB2A7339F015A6906FD741 /* PrivacyInfo.xcprivacy in Resources */,
 			);
@@ -246,6 +248,8 @@
 			files = (
 				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
 				548E922E7FE5069569EB3134 /* SceneDelegate.swift in Sources */,
+				A3FE550877FE4C5EAD62439E /* App.swift in Sources */,
+				4DF7532A8AA04C0797CCE417 /* CapacitorView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -255,20 +259,14 @@
 			files = (
 				35CB5FCA6AB7D770D5E78437 /* AppDelegate.swift in Sources */,
 				01F83DFDA176CD253A098744 /* SceneDelegate.swift in Sources */,
+				E1F17CFC78D6792B8F6B02FA /* App.swift in Sources */,
+				EBD69BEA2FAB22763DE1306A /* CapacitorView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		504EC30B1FED79650016851F /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				504EC30C1FED79650016851F /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
 		504EC3101FED79650016851F /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -329,12 +327,17 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 			};
 			name = Debug;
 		};
@@ -381,12 +384,17 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				VALIDATE_PRODUCT = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 			};
 			name = Release;
 		};
@@ -400,7 +408,7 @@
 				DEVELOPMENT_TEAM = 6V392K7X46;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = App/Info.dev.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -412,6 +420,11 @@
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 			};
 			name = Debug;
 		};
@@ -424,7 +437,7 @@
 				DEVELOPMENT_TEAM = 6V392K7X46;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = App/Info.dev.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -435,6 +448,11 @@
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 			};
 			name = Release;
 		};
@@ -448,7 +466,7 @@
 				DEVELOPMENT_TEAM = 6V392K7X46;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = App/Info.prod.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -460,6 +478,11 @@
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 			};
 			name = Debug;
 		};
@@ -472,7 +495,7 @@
 				DEVELOPMENT_TEAM = 6V392K7X46;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = App/Info.prod.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -483,6 +506,11 @@
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 			};
 			name = Release;
 		};

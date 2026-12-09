@@ -103,6 +103,8 @@ npm run sync:ios:local                      # web build against your LAN IP + np
 npx cap open ios                            # run the App DEV scheme
 ```
 
+Run `npm run sync:ios:local` (or at least `npx cap sync ios`) after every `npm install` / `npm ci`, before opening Xcode. Under Capacitor 9 the app resolves Capacitor from the local `ios/App/CapApp-SPM/symlinks/capacitor-ios` package. That link points into `node_modules` and is created by `cap sync`; it's gitignored because the NAS stack deploy refuses repos that contain symlinks. The plugins still on 8.x (`@capacitor-community/sqlite`, `@capawesome/capacitor-live-update`) only point at it after `cap sync` rewrites their `Package.swift` inside `node_modules`. A fresh install restores their published manifests, so Xcode's package resolution fails until you sync. CI and fastlane already sync before building. This goes away once those plugins ship Capacitor 9 releases.
+
 Setup, the prod build, and how the scripts fit together are in [`docs/ios.md`](docs/ios.md).
 
 ## Testing and Quality

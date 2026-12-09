@@ -1,6 +1,6 @@
 # iOS app
 
-PokePaper ships as a native iOS app through [Capacitor](https://capacitorjs.com/) 8. The same Angular build runs in the app's web view, with on-device SQLite storage (`SqliteStorageEngine`) in place of IndexedDB.
+PokePaper ships as a native iOS app through [Capacitor](https://capacitorjs.com/) 9. The same Angular build runs in the app's web view, with on-device SQLite storage (`SqliteStorageEngine`) in place of IndexedDB.
 
 Status: the native shell, both Xcode targets, native passkey sign-in, TestFlight delivery and over-the-air web updates are in place ([OTA updates](#ota-updates)).
 
@@ -148,4 +148,4 @@ Web-only changes can reach the installed app without a new TestFlight build, thr
 - **Info.plist:** edit `Info.shared.plist` or a target's `Info.*.overlay.plist`, never the generated `Info.dev.plist` / `Info.prod.plist`. Then run `npm run generate:ios-info-plists`.
 - **Versions:** releases bump `package.json` only, and builds copy that version into the Xcode project. So `MARKETING_VERSION` in `project.pbxproj` can lag behind in git. Don't commit a local bump made by a build.
 - **Native HTTP:** `capacitor.config.ts` enables `CapacitorHttp`, so `fetch` and `HttpClient` requests go through native networking. The app's origin is `capacitor://localhost`, and the server sends no CORS headers.
-- **Generated files:** `ios/App/App/public`, `capacitor.config.json` and `config.xml` come from `npx cap sync`, and `ios/passkey.xcconfig` from the prebuild. All are gitignored (`ios/.gitignore`).
+- **Generated files:** `ios/App/App/public`, `capacitor.config.json` and `config.xml` come from `npx cap sync`, and `ios/passkey.xcconfig` from the prebuild. All are gitignored (`ios/.gitignore`). So is the `ios/App/CapApp-SPM/symlinks/capacitor-ios` link that `cap sync` creates (`CapApp-SPM/.gitignore`), because the NAS deploy refuses repos that contain symlinks.

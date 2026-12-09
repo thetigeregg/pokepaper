@@ -18,7 +18,6 @@ export const INFO_PLIST_VARIANTS = {
 };
 
 export const INFO_PLIST_KEY_ORDER = [
-  'CAPACITOR_DEBUG',
   'CFBundleDevelopmentRegion',
   'CFBundleDisplayName',
   'CFBundleExecutable',
@@ -35,7 +34,6 @@ export const INFO_PLIST_KEY_ORDER = [
   'UIApplicationSceneManifest',
   'UIBackgroundModes',
   'UILaunchStoryboardName',
-  'UIMainStoryboardFile',
   'UIRequiredDeviceCapabilities',
   'UISupportedInterfaceOrientations',
   'UISupportedInterfaceOrientations~ipad',
