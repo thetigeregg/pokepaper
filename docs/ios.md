@@ -42,7 +42,7 @@ App DEV has a red "DEV" band on its icon and an App Transport Security exception
 
    On first launch on a device, iOS asks for local network access. Allow it, or the app can't reach your Mac.
 
-Re-run `npm run sync:ios:local` after every web change. Native-only changes (Swift, plists, assets) just need a rebuild in Xcode.
+Re-run `npm run sync:ios:local` after every web change, and after every `npm install` / `npm ci`. `cap sync` creates the gitignored `ios/App/CapApp-SPM/symlinks/capacitor-ios` link and points each plugin's `Package.swift` in `node_modules` at it. Until then Xcode can't resolve packages. Native-only changes (Swift, plists, assets) just need a rebuild in Xcode.
 
 ## Production build
 
