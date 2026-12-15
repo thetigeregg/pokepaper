@@ -25,8 +25,13 @@ const config: CapacitorConfig = {
     CapacitorHttp: {
       enabled: true,
     },
+    // Kept out of iCloud backups (the plugin's default before 9.x; it sets
+    // the flag on every launch). The catalog can be downloaded again and user
+    // data syncs from the server, while a restored outbox could re-push stale
+    // entities over newer edits.
     CapacitorSQLite: {
       iosDatabaseLocation: 'Library/CapacitorDatabase',
+      iosExcludeFromBackup: true,
       iosIsEncryption: false,
     },
     // Off: on `cap sync` the plugin would otherwise write the passkey domain
