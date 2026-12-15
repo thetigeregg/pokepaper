@@ -74,7 +74,7 @@ end
 
 def app_store_export_options
   {
-    method: 'app-store',
+    method: 'app-store-connect',
     signingStyle: 'manual',
     teamID: TEAM_ID,
     provisioningProfiles: {
@@ -88,7 +88,7 @@ def prod_build_app(**extra)
     project: XCODE_PROJECT,
     scheme: 'App PROD',
     configuration: 'Release',
-    export_method: 'app-store',
+    export_method: 'app-store-connect',
     export_options: app_store_export_options,
     clean: true
   }
