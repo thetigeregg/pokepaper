@@ -269,3 +269,7 @@
 ## v0.40.2 - 2026-12-15
 
 - 50162cb chore(deps): update dependencies, Node 24.24.0, fastlane 2.243 (#96)
+
+## v0.40.3 - 2026-12-15
+
+- d2428ba build(ios): upgrade SQLite and live-update plugins to 9.x (#97)
