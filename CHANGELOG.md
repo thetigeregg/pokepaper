@@ -265,3 +265,7 @@
 ## v0.40.1 - 2026-12-09
 
 - 6e5ff8f build(ios): upgrade to Capacitor 9 (#87)
+
+## v0.40.2 - 2026-12-15
+
+- 50162cb chore(deps): update dependencies, Node 24.24.0, fastlane 2.243 (#96)
