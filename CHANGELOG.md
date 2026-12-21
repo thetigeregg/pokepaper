@@ -277,3 +277,7 @@
 ## v0.40.4 - 2026-12-21
 
 - ae0accb chore(deps): update Angular 22.3.4, Ionic 9.1.1, fastify 5.12.10 (#103)
+
+## v0.40.5 - 2026-12-21
+
+- 59c461b fix(ios): lock iPhone to portrait orientation (#104)
