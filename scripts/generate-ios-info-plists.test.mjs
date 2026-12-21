@@ -108,6 +108,33 @@ test('mergeInfoPlistVariant keeps the UIScene manifest in both variants', () => 
   }
 });
 
+test('mergeInfoPlistVariant locks iPhone to portrait and leaves iPad free', () => {
+  const repoRoot = process.cwd();
+
+  for (const variant of ['dev', 'prod']) {
+    const merged = mergeInfoPlistVariant({
+      sharedPath: path.join(repoRoot, 'ios/App/App/Info.shared.plist'),
+      overlayPath: path.join(repoRoot, `ios/App/App/Info.${variant}.overlay.plist`),
+    });
+
+    assert.deepEqual(
+      merged.UISupportedInterfaceOrientations,
+      ['UIInterfaceOrientationPortrait'],
+      variant
+    );
+    assert.deepEqual(
+      merged['UISupportedInterfaceOrientations~ipad'],
+      [
+        'UIInterfaceOrientationPortrait',
+        'UIInterfaceOrientationPortraitUpsideDown',
+        'UIInterfaceOrientationLandscapeLeft',
+        'UIInterfaceOrientationLandscapeRight',
+      ],
+      variant
+    );
+  }
+});
+
 test('generateIosInfoPlists writes outputs matching committed Info plists', () => {
   const repoRoot = process.cwd();
   const tempDir = mkdtempSync(path.join(os.tmpdir(), 'ios-info-plist-'));
