@@ -273,3 +273,7 @@
 ## v0.40.3 - 2026-12-15
 
 - d2428ba build(ios): upgrade SQLite and live-update plugins to 9.x (#97)
+
+## v0.40.4 - 2026-12-21
+
+- ae0accb chore(deps): update Angular 22.3.4, Ionic 9.1.1, fastify 5.12.10 (#103)
