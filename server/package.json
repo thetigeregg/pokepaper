@@ -13,12 +13,12 @@
     "@types/better-sqlite3": "^9.6.0"
   },
   "dependencies": {
-    "@fastify/cookie": "^11.1.5",
-    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/rate-limit": "^11.3.1",
     "@pokepaper/shared": "*",
-    "@simplewebauthn/server": "^14.2.0",
+    "@simplewebauthn/server": "^14.2.1",
     "better-sqlite3": "^13.2.0",
-    "fastify": "^5.12.9",
+    "fastify": "^5.12.10",
     "tsx": "^4.23.16"
   }
 }
