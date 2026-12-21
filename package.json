@@ -77,7 +77,7 @@
     "@angular/core": "^22.3.3",
     "@angular/forms": "^22.3.3",
     "@angular/platform-browser": "^22.3.3",
-    "@angular/platform-browser-dynamic": "^22.3.3",
+    "@angular/platform-browser-dynamic": "^22.3.4",
     "@angular/router": "^22.3.3",
     "@angular/service-worker": "^22.3.3",
     "@capacitor-community/sqlite": "^9.0.0",
